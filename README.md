@@ -1,6 +1,6 @@
 # git-practice
 # My first GitHub project
 
-I am learning Git for Data Visualization in BI.
+My amazing BI project
 
 This is my first branch.
